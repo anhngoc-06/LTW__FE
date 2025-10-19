@@ -1,0 +1,33 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Xác nhận đơn hàng</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" />
+</head>
+<body class="bg-light">
+    <div class="container mt-5 text-center">
+        <h2 class="text-primary mb-4">Xác nhận đơn hàng</h2>
+        <div class="bg-white p-4 rounded shadow-sm">
+            <p><b>Họ tên khách hàng:</b> @ViewBag.HoTen</p>
+            <p><b>Địa chỉ giao hàng:</b> @ViewBag.DiaChi</p>
+            <p><b>Tổng tiền:</b> <span class="text-danger">@ViewBag.TongTien VNĐ</span></p>
+
+            <form method="post" action="/Home/XacNhanDonHang">
+                <input type="hidden" name="HoTen" value="@ViewBag.HoTen" />
+                <input type="hidden" name="DiaChi" value="@ViewBag.DiaChi" />
+                <input type="hidden" name="TongTien" value="@ViewBag.TongTien" />
+                <button type="submit" class="btn btn-success btn-block mt-3">Xác nhận đơn hàng</button>
+            </form>
+        </div>
+
+        <a href="/Home/Index" class="btn btn-primary mt-4">Quay lại trang chủ</a>
+    </div>
+
+</body>
+</html>

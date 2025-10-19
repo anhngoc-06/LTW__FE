@@ -1,0 +1,123 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Chi tiết sản phẩm | Nhà Thuốc Long Châu</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f6f8fc;
+        }
+
+        .product-detail {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin-top: 30px;
+        }
+
+        .product-image img {
+            width: 100%;
+            border-radius: 10px;
+            object-fit: contain;
+        }
+
+        .product-info h2 {
+            font-size: 22px;
+            color: #1a237e;
+        }
+
+        .product-info .price {
+            font-size: 24px;
+            color: #1976d2;
+            font-weight: bold;
+        }
+
+        .product-info .old-price {
+            text-decoration: line-through;
+            color: gray;
+            margin-left: 10px;
+        }
+
+        .buy-btn {
+            background-color: #005eff;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 10px 20px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+            .buy-btn:hover {
+                background-color: #003d99;
+            }
+
+        .product-tabs {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        .tab-title {
+            font-weight: bold;
+            font-size: 18px;
+            color: #0d47a1;
+            margin-bottom: 10px;
+        }
+
+        .tab-content {
+            font-size: 15px;
+            color: #333;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container product-detail">
+        <div class="row">
+            <div class="col-md-5 product-image">
+                <img src="https://cdn.nhathuoclongchau.com.vn/unsafe/256x0/filters:quality(90)/https://cms-prod.s3-sgn09.fptcloud.com/DSC_09275_85d45ab994.jpg" alt="">
+            </div>
+
+
+            <div class="col-md-7 product-info">
+                <h2>Sữa bột Glucerna Abbott bổ sung dinh dưỡng đặc biệt cho người tiểu đường</h2>
+                <p class="text-muted">Xuất xứ: Hoa Kỳ | Thương hiệu: ABBOTT MANUFACTURING SINGAPORE PRIVATE LIMITED </p>
+                <div class="product-price">
+                    <span class="new-price">838.000đ</span>
+                    <span class="old-price">84.000đ</span>
+                </div>
+
+
+
+                <button class="buy-btn"><i class="fa fa-shopping-cart"></i> Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container product-tabs">
+        <div class="tab-title">Mô tả sản phẩm</div>
+        <div class="tab-content">
+            <p>Sữa bột Glucerna Abbott bổ sung dinh dưỡng đặc biệt cho người đái tháo đường</p>
+
+            <p><b>Thành phần:</b> Chất béo thực vật, Đạm whey, Maltodextrin, Dầu đậu nành, dầu hướng dương,...</p>
+
+            <p><b>Công dụng:</b> Giúp kiểm soát đường huyết cho người đái tháo đường, tiền đái tháo đường và đái tháo đường thai kỳ..</p>
+
+            <p>
+                <b>Cách dùng:</b> Để pha 1 ly 237ml, cho 200ml nước chín để nguội vào ly. Vừa từ từ cho vào ly 5 muỗng gạt ngang (muỗng có sẵn trong hộp) tương đương 52,1 g bột Glucerna, vừa khuấy đều cho đến khi bột tan hết.
+            </p>
+
+        </div>
+    </div>
+</body>
+</html>

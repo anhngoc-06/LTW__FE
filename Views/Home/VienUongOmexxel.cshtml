@@ -1,0 +1,128 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Chi tiết sản phẩm | Nhà Thuốc Long Châu</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f6f8fc;
+        }
+
+        .product-detail {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin-top: 30px;
+        }
+
+        .product-image img {
+            width: 100%;
+            border-radius: 10px;
+            object-fit: contain;
+        }
+
+        .product-info h2 {
+            font-size: 22px;
+            color: #1a237e;
+        }
+
+        .product-info .price {
+            font-size: 24px;
+            color: #1976d2;
+            font-weight: bold;
+        }
+
+        .product-info .old-price {
+            text-decoration: line-through;
+            color: gray;
+            margin-left: 10px;
+        }
+
+        .buy-btn {
+            background-color: #005eff;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 10px 20px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+            .buy-btn:hover {
+                background-color: #003d99;
+            }
+
+        .product-tabs {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        .tab-title {
+            font-weight: bold;
+            font-size: 18px;
+            color: #0d47a1;
+            margin-bottom: 10px;
+        }
+
+        .tab-content {
+            font-size: 15px;
+            color: #333;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container product-detail">
+        <div class="row">
+            <div class="col-md-5 product-image">
+                <img src="https://cdn.nhathuoclongchau.com.vn/unsafe/256x0/filters:quality(90)/https://cms-prod.s3-sgn09.fptcloud.com/DSC_09340_3ff6e5fa6d.png" alt="">
+            </div>
+
+
+            <div class="col-md-7 product-info">
+                <h2>Viên uống Omexxel Ginkgo 120 tăng cường tuần hoàn máu não</h2>
+                <p class="text-muted">
+                    Xuất xứ: Hoa Kỳ | Thương hiệu:
+                    PHARMAXX INC
+                </p>
+                <div class="product-price">
+                    <span class="new-price">575.000đ</span>
+
+                </div>
+
+
+                <button class="buy-btn"><i class="fa fa-shopping-cart"></i> Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container product-tabs">
+        <div class="tab-title">Mô tả sản phẩm</div>
+        <div class="tab-content">
+            <p>Viên uống Omexxel Ginkgo 120 hỗ trợ tăng cường tuần hoàn máu não, tốt cho tim mạch</p>
+
+            <p>
+                <b>Thành phần:</b>
+                Dầu cá, Chiết xuất lá Bạch quả
+            </p>
+
+            <p><b>Công dụng:</b> Omexxel Ginkgo 120 hỗ trợ tăng cường tuần hoàn máu não, tốt cho tim mạch.</p>
+
+            <p>
+                <b>Cách dùng:</b>Người lớn: Uống 1 viên nang mềm, một hoặc hai lần một ngày với nước sau bữa ăn.
+            </p>
+
+        </div>
+    </div>
+</body>
+</html>
